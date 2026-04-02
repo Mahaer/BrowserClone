@@ -1,0 +1,568 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+img{
+    color-scheme: light only;
+}
+.main{
+    background-image: url();
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.main > div:first-child{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main div main > div:first-child{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.searchbar > div{
+    display: flex;
+    align-items: center;
+}
+.searchbar > div > input{
+    min-width:800px ;
+    max-width: 1000px;
+    height: 45px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    font-size: 30px;
+    border: 0px;
+    padding-left: 10px;
+    background-color: lightgray;
+}
+.searchbar > div > input::placeholder{
+    font-size: 25px;
+    color: rgb(88, 88, 88);
+}
+.searchbar > div > input:focus::placeholder{
+    opacity: 0;
+}
+.searchbar > div > input:focus{
+    outline: none;
+}
+.searchbar > div > button{
+    height: 45px;
+    width: 45px;
+    border-top-right-radius:15px ;
+    border-bottom-right-radius: 15px;
+    background-position: center;
+    background-size: cover;
+    background-color: lightgray;
+    border: 0px;
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+}
+.searchbar > div > button > img{
+    width: 36px;
+    height: 36px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: lightgray;
+}
+.searchbar > div > button:hover{
+    cursor: pointer;
+}
+.searchbar > div{
+    padding: 5px;
+    border-radius: 22px;
+    background-color: lightgray;
+    box-shadow: 4px 4px 20px 6px black;
+    width: fit-content;
+    margin-top: 300px;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+}
+header > div:last-child{
+    width: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: right;
+}
+header{
+    width: 100%;
+    background-color: lightgray;
+}
+
+header > div:last-child > a{
+    text-decoration: none;
+    color: lightgray;
+    font-size: 35px;
+    font-weight: 500;
+    margin-right: 10px;
+    user-select: none;
+}
+header > div:last-child > a:hover{
+    color: white;
+    font-weight: 600;
+    transition: 0.2s;
+    margin-right: 10px;
+    margin-bottom: -1px;
+}
+header > div:last-child > div > img{
+    width: 80px;
+    margin-top: -16px;
+    user-select: none;
+}
+header > div:last-child > div{
+    display: flex;
+    align-items: center;
+    height: 40px;
+}
+header > div:last-child > div:hover > .keyboard{
+    visibility: visible;
+    transition: 1s;
+    height: fit-content;
+}
+header > div:last-child > div:hover{
+    cursor: pointer;
+}
+.keyboard {
+    display: grid;
+    grid-template-columns: repeat(26, 20px);
+    grid-template-rows: repeat(5, 40px);
+    background-color: lightgray;
+    width: fit-content;
+    height: fit-content;
+    padding: 20px;
+    border-radius: 10px;
+    gap: 8px;
+    margin-top: 300px;
+    position: absolute;
+    box-shadow: 4px 4px 20px 6px black;
+    right: 40px;
+    top: -260px;
+    visibility: hidden;
+    height: 0px;
+    user-select: none;
+}
+.keyboard > div {
+    border: 1px solid black;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    background-color: gray;
+    user-select: none;
+}
+.keyboard > div:hover{
+    background-color: rgb(155, 155, 155);
+    transition: 0.2s;
+    cursor: pointer;
+}
+.moreboard > div{
+    background-color: lightgray;
+    box-shadow: -8px 4px 20px 0px black;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+    position: absolute;
+    top: 300px;
+    width: 580px;
+    resize: horizontal;
+    overflow: visible;
+    padding: 20px 10px 10px 20px;
+    right: 760px;
+    top: 200px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    visibility: hidden;
+}
+.moreboard > div > div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.moreboard > div > div{
+    border: 1px solid black;
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    background-color: gray;
+    border-radius: 10px;
+}
+@media (max-width: 1400px){
+    .moreboard > div{
+        left: 0;
+        top: 270px;
+        box-shadow: 4px 20px 25px -10px black;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 0px;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        flex-direction: row;
+    }
+}
+
+.calculator{
+    display: flex;
+    align-items: center;
+    user-select: none;
+}
+.calculator > img{
+    height: 32px;
+    margin-top: 2px;
+}
+.calculator > div{
+    display: grid;
+    grid-template-columns: repeat(4, 50px);
+    gap: 10px;
+    grid-template-rows: 40px repeat(7, 50px);
+    background-color: lightgray;
+    border-radius: 15px;
+    position: absolute;
+    right: 95px;
+    top: 40px;
+    box-shadow: 4px 4px 20px 6px black;
+    padding: 20px;
+    visibility: hidden;
+}
+.calculator:hover > div{
+    visibility: visible;
+}
+.calculator:hover{
+    cursor: pointer;
+}
+.calculator > div > input, .calculator > div > div, .calculator > div > a > div{
+    border: 1px solid black;
+    font-size: 35px;
+    background-color: gray;
+    border-radius: 10px;
+}
+.calculator > div > a{
+    color: white;
+    text-decoration: none;
+}
+.calculator > div > a > div{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.calculator > div > div{
+    font-size: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.calculator > div > input{
+    text-align: right;
+    padding-right:5px;
+    padding-left: 5px;
+    caret-color: transparent;
+}
+.calculator > div > div:hover{
+    background-color: rgb(155, 155, 155);
+    transition: 0.2s;
+    cursor: pointer;
+}
+.calculator > div > h1{
+    font-size: 40px;
+    text-align: center;
+}
+.calculator > div > div > sup{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.calculator > div > div > sub{
+    margin-top: 10px;
+    font-size: 20px;
+}
+.colorpicker-container {
+    position: relative;
+    display: inline-block;
+    margin-right: 10px;
+    user-select: none;
+}
+.colorpicker-container input[type="color"]::-webkit-color-swatch-wrapper {
+    display: none;
+}
+.colorpicker-container input[type="color"] {
+    border: none; 
+    padding: 0; 
+    width:35px; 
+    height: 45px; 
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0; 
+    cursor: pointer;
+    z-index: 1;
+}
+.colorpicker-image {
+    position: relative;
+    width: 35px;
+    height: 35px; 
+    background-image: url('images/colorpicker.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+.colorpicker-container > div:last-child{
+    border-radius: 15px;
+    width: 255px;
+    height: 270px;
+    background-color: lightgray;
+    position: absolute;
+    top: 40px;
+    right: -10px;
+    box-shadow: 4px 4px 20px 6px black;
+    visibility: hidden;
+    z-index: 15;
+}
+.datetime{
+    display: inline-flex;
+    align-items: center;
+    margin-right: 14px;
+    user-select: none;
+}
+.datetime > button > img{
+    width: 22px;
+}
+.datetime > button{
+    border: none;
+    background-color: transparent;
+    margin-top: 4px;
+}
+.datetime > button:hover{
+    cursor: pointer;
+}
+.datetime > h5{
+    font-size: 22px;
+    font-weight: 500;
+    color: darkgrey;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-right: 10px;
+}
+.datetime > h5:hover{
+    color: white;
+    transition: 0.2s;
+}
+.datetime > h5:first-child{
+    margin-right: 10px !important;
+}
+
+.bookmarks > div > img, .bookmarks > a > div > img{
+    width: 18px;
+    height: 18px;
+    margin: 0px 6px;
+}
+.bookmarks{
+    display: flex;
+    user-select: none;
+}
+header > div:first-child{
+    display: flex;
+    align-items: center;
+    padding-left: 5px;
+}
+.bookmarks > div, .bookmarks > a > div{
+    display: inline-flex;
+    align-self: center;
+    padding: 6px 8px 6px 0px;
+}
+.bookmarks > div > label, .bookmarks > a > div > label{
+    margin-right: 1px;
+    display: flex;
+}
+.bookmarks > div > label > h2, .bookmarks > a > div > label h2{
+    font-size: 1rem;
+    font-weight: 500;
+}
+.bookmarks > div:hover, .bookmarks > a > div:hover{
+    background-color: rgb(228, 228, 228);
+    transition: 0.2s;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.bookmarks > div:hover > .bookmark-nest, .bookmarks > a > div:hover > .bookmark-nest, .bookmark-nest:hover{
+    visibility: visible;
+}
+.bookmark-nest:hover{
+    cursor: auto;
+}
+.bookmarks > div > label > h2:first-child, .bookmarks > a > div > label > h2:first-child{
+    margin-right: 3px;
+}
+.bookmarks > a{
+    color: white;
+}
+.bookmark-nest{
+    position: absolute;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 20px 6px black;
+    background-color: lightgray;
+    top: 35px;
+    display: flex;
+    flex-direction: column;
+    visibility: hidden;
+}
+.bookmark-nest > div, .bookmark-nest > a > div{
+    display: flex;
+    margin: 5px 0px;
+}
+.bookmark-nest > div:hover, .bookmark-nest > a > div:hover{
+    border-radius: 10px;
+    background-color:rgb(228, 228, 228);
+    transition: 0.2s;
+}
+.bookmark-nest > div > img, .bookmark-nest > a > div > img{
+    width: 20px;
+    height: 20px;
+    margin: 5px;
+}
+.bookmark-nest > div > h3, .bookmark-nest > a > div > h3{
+    margin: 5px;
+    font-weight: 400;
+}
+.bookmark-nest > a{
+    text-decoration: none;
+    color: white;
+}
+.bookmark-nest > div:hover > div{
+    visibility: visible;
+}
+.bookmark-nest > div > div{
+    position: absolute;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 20px 6px black;
+    background-color: lightgray;
+    display: flex;
+    flex-direction: column;
+    left: 165px;
+    top: 215px;
+    visibility: hidden;
+}
+.bookmark-nest > div > div > a > div{
+    display: flex;
+}
+.bookmark-nest > div > div > a > div:hover{
+    background-color: rgb(228, 228, 228);
+    transition: 0.2s;
+    border-radius: 10px;
+}
+.bookmark-nest > div > div > a > div > img{
+    width: 20px;
+    height: 20px;
+    background-position: center;
+    margin: 7px 7px 5px 8px;
+}
+.bookmark-nest > div > div > a > div > div{
+    display: flex;
+    margin: 5px;
+    margin-top: 7px;
+}
+.bookmark-nest > div > div > a{
+    text-decoration: none;
+    color: white;
+}
+.bookmark-nest > div > div > a > div > div > h3{
+    font-weight: 400;
+    margin-right: 6px;
+}
+.sites > div{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.sites > div > a{
+    text-decoration: none;
+    color: rgb(88, 88, 88);
+}
+.sites > div > a > div{
+    background-color: rgba(228, 228, 228, 0.8);
+    box-shadow: 2px 2px 20px 2px black;
+    width: fit-content;
+    height: fit-content;
+    padding: 14px;
+    border-radius: 100px;
+    position: relative;
+}
+.sites > div > a > div > img{
+    width: 56px;
+}
+.sites > div > a > div > p{
+    position: absolute;
+    top: 70px;
+    left: 18px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width:1290px) {
+    .datetime > h5{
+        visibility: hidden;
+        display: none;
+    }
+    .datetime > button{
+        visibility: hidden;
+        display: none;
+    }
+}
+@media only screen and (max-width:1120px){
+    .colorpicker-container{
+        display: none;
+        visibility: hidden;
+        position: absolute;
+    }
+}
+@media only screen and (max-width:1050px){
+    .keyboard-container{
+        display: none;
+        visibility: hidden;
+        position: absolute;
+    }
+    .calculator{
+        margin-right: 10px;
+    }
+    .calculator > div{
+        right: 5px;
+    }
+}
+@media only screen and (max-width:1100px){
+    header > div:last-child > a{
+        visibility: hidden;
+        display: none;
+    }
+}
